@@ -1,0 +1,16 @@
+{
+  "name": "wwatch-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Evan Mercer",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "watch": "node --experimental-strip-types src/watch.ts",
+    "test": "node --experimental-strip-types --test tests/",
+    "check": "node --experimental-strip-types --check src/watch.ts"
+  }
+}
