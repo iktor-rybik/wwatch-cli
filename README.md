@@ -45,6 +45,7 @@ $ node --experimental-strip-types src/watch.ts 0x1111... --rpc http://localhost:
 - One line for the first reading, then one line per non-zero delta.
 - `eth_getBalance` and `eth_blockNumber` go out together on every tick.
 - Transport errors end the loop with code 1 instead of retrying quietly.
+- An interrupt ends the loop without printing a stack trace.
 
 ## Tests
 
